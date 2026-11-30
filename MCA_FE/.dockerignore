@@ -1,0 +1,5 @@
+MCA_Syllabus/node_modules
+MCA_Syllabus/dist
+MCA_Syllabus/.env*
+.git
+.gitignore
