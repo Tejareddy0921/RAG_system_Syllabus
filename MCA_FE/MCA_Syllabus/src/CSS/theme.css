@@ -1,0 +1,661 @@
+:root {
+  color-scheme: dark;
+  --theme-ink: #e8f1f5;
+  --theme-muted: #9aabb7;
+  --theme-primary: #c0ff4d;
+  --theme-primary-dark: #a7e83c;
+  --theme-secondary: #43e6c1;
+  --theme-soft: #1c2a2a;
+  --theme-soft-strong: #263a38;
+  --theme-border: #2b3a43;
+  --theme-page: #0b1015;
+  --theme-surface: #121a21;
+  --theme-surface-raised: #18232b;
+}
+
+.login-page,
+.register-page {
+  color: var(--theme-ink);
+  background:
+    radial-gradient(ellipse at 12% 10%, rgb(8 127 104 / 12%), transparent 36%),
+    radial-gradient(ellipse at 92% 88%, rgb(25 165 138 / 12%), transparent 34%),
+    var(--theme-page);
+}
+
+.login-card,
+.register-card {
+  border-color: var(--theme-border);
+  box-shadow: 0 24px 70px rgb(23 60 54 / 10%);
+}
+
+.login-mark,
+.register-mark,
+.dashboard-brand-mark,
+.faculty-brand-mark,
+.student-home-logo {
+  background: linear-gradient(135deg, var(--theme-primary), var(--theme-secondary));
+}
+
+.login-eyebrow,
+.register-eyebrow {
+  color: var(--theme-primary);
+}
+
+.login-card h1,
+.register-card h1,
+.login-form label,
+.register-form label {
+  color: var(--theme-ink);
+}
+
+.login-intro,
+.register-intro,
+.register-help {
+  color: var(--theme-muted);
+}
+
+.login-form input,
+.register-form input,
+.register-form select {
+  border-color: var(--theme-border);
+  color: var(--theme-ink);
+}
+
+.login-form input:focus,
+.register-form input:focus,
+.register-form select:focus {
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 0 3px rgb(8 127 104 / 14%);
+}
+
+.login-form button,
+.register-form button {
+  background: var(--theme-primary);
+}
+
+.login-form button:hover:not(:disabled),
+.register-form button:hover:not(:disabled) {
+  background: var(--theme-primary-dark);
+}
+
+.login-register-link button,
+.register-footer button {
+  color: var(--theme-primary);
+}
+
+.dashboard-shell,
+.faculty-dashboard,
+.student-home {
+  color: var(--theme-ink);
+  background: var(--theme-page);
+}
+
+.dashboard-sidebar,
+.dashboard-topbar,
+.faculty-sidebar,
+.faculty-header,
+.student-home-header,
+.student-chat-sidebar,
+.student-chat-panel,
+.faculty-card,
+.faculty-summary article,
+.dashboard-stat-card,
+.dashboard-semester-card,
+.dashboard-empty {
+  border-color: var(--theme-border);
+  background-color: #fff;
+}
+
+.dashboard-brand,
+.faculty-brand,
+.student-home-brand,
+.dashboard-welcome h1,
+.dashboard-section-heading h2,
+.dashboard-assistant h2,
+.faculty-welcome h1,
+.faculty-section-heading h2 {
+  color: var(--theme-ink);
+}
+
+.dashboard-nav-link:hover,
+.dashboard-nav-link-active,
+.dashboard-signout:hover,
+.faculty-nav-link:hover,
+.faculty-nav-link-active,
+.faculty-signout:hover {
+  background: var(--theme-soft);
+  color: var(--theme-primary);
+}
+
+.dashboard-nav-link-active > span,
+.faculty-nav-link-active > span {
+  color: var(--theme-primary);
+}
+
+.dashboard-help-card,
+.faculty-help-card {
+  border-color: var(--theme-border);
+  background: #f8fcfa;
+}
+
+.dashboard-help-icon,
+.faculty-help-icon,
+.dashboard-user-avatar,
+.faculty-account-avatar,
+.student-home-avatar {
+  background: var(--theme-soft);
+  color: var(--theme-primary);
+}
+
+.dashboard-help-card a,
+.dashboard-welcome h1 span,
+.dashboard-footer span,
+.dashboard-overline,
+.faculty-eyebrow,
+.student-chat-overline {
+  color: var(--theme-primary);
+}
+
+.dashboard-welcome,
+.faculty-welcome {
+  background: linear-gradient(112deg, #e6f5f0 0%, #eaf7f4 56%, #f1faf7 100%);
+}
+
+.dashboard-art-orbit {
+  border-color: rgb(8 127 104 / 20%);
+}
+
+.dashboard-art-book,
+.faculty-welcome-icon {
+  background: linear-gradient(140deg, var(--theme-primary), var(--theme-secondary));
+  box-shadow: 0 12px 25px rgb(8 127 104 / 20%);
+}
+
+.dashboard-art-spark {
+  color: var(--theme-secondary);
+}
+
+.dashboard-stat-icon-blue,
+.dashboard-semester-icon,
+.faculty-summary-icon,
+.faculty-section-icon,
+.student-chat-welcome-icon {
+  background: var(--theme-soft);
+  color: var(--theme-primary);
+}
+
+.dashboard-stat-icon-violet,
+.dashboard-semester-icon-1,
+.faculty-summary-icon-purple,
+.faculty-section-icon-purple {
+  background: #e3f3ed;
+  color: #15836e;
+}
+
+.dashboard-section-count {
+  background: var(--theme-soft);
+  color: var(--theme-primary-dark);
+}
+
+.dashboard-assistant-icon {
+  background: linear-gradient(140deg, #e3f4ee, #eef9f5);
+  color: var(--theme-primary);
+}
+
+.dashboard-question-form textarea:focus {
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 0 3px rgb(8 127 104 / 13%);
+}
+
+.dashboard-question-form button {
+  background: var(--theme-primary);
+}
+
+.dashboard-question-form button:hover:not(:disabled) {
+  background: var(--theme-primary-dark);
+}
+
+.dashboard-filter-note {
+  color: var(--theme-primary);
+}
+
+.dashboard-answer-check {
+  background: var(--theme-soft);
+  color: var(--theme-primary);
+}
+
+.dashboard-semester-card:hover {
+  border-color: #8bcbbb;
+  box-shadow: 0 8px 20px rgb(8 127 104 / 9%);
+}
+
+.dashboard-semester-card-selected {
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 0 2px rgb(8 127 104 / 12%);
+}
+
+.faculty-upload-form input[type="text"]:focus,
+.faculty-upload-form input[type="file"]:focus {
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 0 3px rgb(8 127 104 / 13%);
+}
+
+.faculty-file-label input[type="file"]::file-selector-button {
+  background: var(--theme-soft);
+  color: var(--theme-primary-dark);
+}
+
+.faculty-primary-button,
+.student-chat-composer button {
+  background: var(--theme-primary);
+}
+
+.faculty-primary-button:hover:not(:disabled),
+.student-chat-composer button:hover:not(:disabled) {
+  background: var(--theme-primary-dark);
+}
+
+.faculty-refresh-button:hover:not(:disabled),
+.faculty-account button:hover,
+.student-home-account button:hover {
+  border-color: #9acfc1;
+  color: var(--theme-primary);
+}
+
+.student-home-account button,
+.student-chat-sidebar select,
+.student-chat-composer,
+.student-chat-suggestion,
+.student-message-content > p,
+.student-message-sources,
+.student-chat-panel-heading {
+  border-color: var(--theme-border);
+}
+
+.student-chat-sidebar select:focus,
+.student-chat-composer:focus-within {
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 0 3px rgb(8 127 104 / 13%);
+}
+
+.student-chat-tip {
+  background: #eff8f5;
+}
+
+.student-chat-tip > span,
+.student-chat-tip strong {
+  color: var(--theme-primary-dark);
+}
+
+.student-chat-status-dot {
+  background: var(--theme-secondary);
+  box-shadow: 0 0 0 3px var(--theme-soft);
+}
+
+.student-chat-welcome-icon {
+  background: linear-gradient(140deg, #e3f4ee, #eef9f5);
+}
+
+.student-chat-message-user .student-message-content > p {
+  border-color: #cce8df;
+  background: #edf8f4;
+  color: #214f45;
+}
+
+.student-message-avatar {
+  background: var(--theme-soft);
+  color: var(--theme-primary);
+}
+
+@media (max-width: 800px) {
+  .faculty-sidebar,
+  .dashboard-sidebar {
+    border-bottom-color: var(--theme-border);
+  }
+}
+
+body {
+  color: var(--theme-ink);
+  background: var(--theme-page);
+}
+
+.login-page,
+.register-page {
+  background:
+    radial-gradient(ellipse at 12% 10%, rgb(192 255 77 / 11%), transparent 36%),
+    radial-gradient(ellipse at 92% 88%, rgb(67 230 193 / 10%), transparent 34%),
+    var(--theme-page);
+}
+
+.login-card,
+.register-card {
+  border-color: var(--theme-border);
+  background: var(--theme-surface);
+  box-shadow: 0 24px 70px rgb(0 0 0 / 40%), 0 0 32px rgb(192 255 77 / 4%);
+}
+
+.login-form input,
+.register-form input,
+.register-form select,
+.student-chat-sidebar select,
+.faculty-upload-form input[type="text"],
+.faculty-upload-form input[type="file"] {
+  background-color: var(--theme-surface-raised);
+  color: var(--theme-ink);
+}
+
+.login-form input::placeholder,
+.register-form input::placeholder {
+  color: #788b96;
+}
+
+.login-form button,
+.register-form button,
+.faculty-primary-button,
+.student-chat-composer button,
+.dashboard-question-form button {
+  color: #11170b;
+  box-shadow: 0 0 18px rgb(192 255 77 / 13%);
+}
+
+.login-form button:hover:not(:disabled),
+.register-form button:hover:not(:disabled),
+.faculty-primary-button:hover:not(:disabled),
+.student-chat-composer button:hover:not(:disabled),
+.dashboard-question-form button:hover:not(:disabled) {
+  filter: brightness(1.08);
+  box-shadow: 0 0 24px rgb(192 255 77 / 24%);
+}
+
+.login-error,
+.register-error,
+.student-chat-error,
+.faculty-message-error {
+  color: #ff8585;
+}
+
+.login-success,
+.faculty-message-success {
+  color: #6ee7a8;
+}
+
+.login-footer,
+.register-footer {
+  border-color: var(--theme-border);
+}
+
+.dashboard-shell,
+.faculty-dashboard,
+.student-home {
+  color: var(--theme-ink);
+  background: var(--theme-page);
+}
+
+.dashboard-sidebar,
+.dashboard-topbar,
+.faculty-sidebar,
+.faculty-header,
+.student-home-header,
+.student-chat-sidebar,
+.student-chat-panel,
+.faculty-card,
+.faculty-summary article,
+.dashboard-stat-card,
+.dashboard-semester-card,
+.dashboard-empty {
+  border-color: var(--theme-border);
+  background-color: var(--theme-surface);
+}
+
+.dashboard-welcome,
+.faculty-welcome {
+  background: linear-gradient(112deg, #182521 0%, #19252a 55%, #1b2029 100%);
+}
+
+.dashboard-help-card,
+.faculty-help-card,
+.student-chat-tip,
+.dashboard-question-form,
+.dashboard-assistant-icon {
+  border-color: var(--theme-border);
+  background: var(--theme-surface-raised);
+}
+
+.dashboard-brand,
+.faculty-brand,
+.student-home-brand,
+.dashboard-welcome h1,
+.dashboard-section-heading h2,
+.dashboard-assistant h2,
+.faculty-welcome h1,
+.faculty-section-heading h2,
+.faculty-summary strong,
+.faculty-help-card strong,
+.faculty-list-empty strong,
+.faculty-upload-form label,
+.student-chat-sidebar h1,
+.student-chat-panel-heading strong,
+.student-chat-welcome h2 {
+  color: var(--theme-ink);
+}
+
+.dashboard-nav-link,
+.faculty-nav-link,
+.faculty-signout,
+.dashboard-signout,
+.faculty-account,
+.student-home-account-label {
+  color: var(--theme-muted);
+}
+
+.dashboard-nav-link:hover,
+.dashboard-nav-link-active,
+.dashboard-signout:hover,
+.faculty-nav-link:hover,
+.faculty-nav-link-active,
+.faculty-signout:hover {
+  background: var(--theme-soft);
+  color: var(--theme-primary);
+}
+
+.dashboard-help-card p,
+.faculty-help-card p,
+.faculty-welcome p:last-child,
+.faculty-breadcrumb,
+.faculty-account strong,
+.faculty-account small,
+.faculty-file-selected,
+.faculty-file-info small,
+.faculty-file-readonly,
+.faculty-section-heading p,
+.faculty-list-state,
+.faculty-list-empty,
+.faculty-semester-group h3,
+.student-chat-description,
+.student-chat-tip p,
+.student-chat-welcome > p,
+.student-chat-panel-heading > span,
+.student-message-author,
+.student-chat-thinking {
+  color: var(--theme-muted);
+}
+
+.faculty-welcome-icon,
+.dashboard-art-book {
+  border-color: rgb(192 255 77 / 20%);
+  background: linear-gradient(140deg, var(--theme-primary), var(--theme-secondary));
+  color: #10170c;
+  box-shadow: 0 0 24px rgb(192 255 77 / 18%);
+}
+
+.faculty-file-info strong {
+  color: var(--theme-ink);
+}
+
+.faculty-delete-button {
+  border-color: #60363a;
+  background: #2b1d22;
+  color: #ff9a9a;
+}
+
+.faculty-delete-button:hover:not(:disabled) {
+  background: #3a2228;
+}
+
+.faculty-pdf-icon {
+  background: #352226;
+  color: #ff9a9a;
+}
+
+.faculty-summary p {
+  color: #8799a4;
+}
+
+.faculty-upload-form input[type="text"]:focus,
+.faculty-upload-form input[type="file"]:focus,
+.student-chat-sidebar select:focus,
+.student-chat-composer:focus-within,
+.dashboard-question-form textarea:focus,
+.login-form input:focus,
+.register-form input:focus,
+.register-form select:focus {
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 0 3px rgb(192 255 77 / 15%);
+}
+
+.faculty-file-label input[type="file"]::file-selector-button {
+  background: var(--theme-soft);
+  color: var(--theme-primary);
+}
+
+.faculty-refresh-button,
+.faculty-account button,
+.student-home-account button,
+.app-navbar-logout {
+  border-color: var(--theme-border);
+  background: var(--theme-surface-raised);
+  color: var(--theme-muted);
+}
+
+.faculty-refresh-button:hover:not(:disabled),
+.faculty-account button:hover,
+.student-home-account button:hover,
+.app-navbar-logout:hover {
+  border-color: var(--theme-primary);
+  background: var(--theme-soft);
+  color: var(--theme-primary);
+}
+
+.faculty-list-state,
+.faculty-list-empty {
+  border-color: var(--theme-border);
+}
+
+.faculty-message-error {
+  background: #351d22;
+}
+
+.faculty-message-success {
+  background: #172d26;
+}
+
+.faculty-syllabus-row,
+.faculty-semester-group,
+.faculty-section-heading,
+.student-chat-panel-heading,
+.student-message-sources article {
+  border-color: var(--theme-border);
+}
+
+.student-chat-tip {
+  background: #172522;
+}
+
+.student-chat-tip > span,
+.student-chat-tip strong,
+.student-chat-overline,
+.faculty-eyebrow,
+.dashboard-overline {
+  color: var(--theme-primary);
+}
+
+.student-chat-welcome-icon,
+.student-chat-suggestion,
+.student-message-content > p,
+.student-message-sources,
+.student-chat-composer,
+.student-chat-sidebar select {
+  border-color: var(--theme-border);
+  background: var(--theme-surface-raised);
+}
+
+.student-chat-suggestion,
+.student-message-sources > strong,
+.student-message-sources article span {
+  color: var(--theme-muted);
+}
+
+.student-message-content > p,
+.student-message-sources article p,
+.student-chat-composer textarea {
+  color: var(--theme-ink);
+}
+
+.student-chat-composer textarea {
+  background: transparent;
+}
+
+.student-chat-composer textarea::placeholder {
+  color: #788b96;
+}
+
+.student-chat-composer > p {
+  color: #8799a4;
+}
+
+.student-chat-message-user .student-message-content > p {
+  border-color: rgb(67 230 193 / 30%);
+  background: #172b2b;
+  color: #d8fff5;
+}
+
+.student-message-sources article {
+  border-top-color: var(--theme-border);
+}
+
+.student-chat-status-dot {
+  background: var(--theme-secondary);
+  box-shadow: 0 0 0 3px rgb(67 230 193 / 13%), 0 0 12px rgb(67 230 193 / 50%);
+}
+
+.app-navbar {
+  border-bottom-color: var(--theme-border);
+  background: var(--theme-surface);
+  color: var(--theme-ink);
+}
+
+.app-navbar-brand,
+.app-navbar-user {
+  color: var(--theme-ink);
+}
+
+.app-navbar-brand small,
+.app-navbar-user small,
+.app-navbar-page-title {
+  color: var(--theme-muted);
+}
+
+.app-navbar-logout:focus-visible,
+.app-navbar-brand:focus-visible {
+  outline-color: rgb(192 255 77 / 55%);
+}
+
+.dashboard-semester-card:hover {
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 20px rgb(192 255 77 / 9%);
+}
+
+.dashboard-semester-card-selected {
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 0 2px rgb(192 255 77 / 15%);
+}
